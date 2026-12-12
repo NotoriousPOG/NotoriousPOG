@@ -75,6 +75,8 @@
   ·
   <a href="https://github.com/NotoriousPOG/soc-agent-skills">soc-agent-skills</a>
   ·
+  <a href="https://github.com/NotoriousPOG/blue-team-kit">blue-team-kit</a>
+  ·
   <a href="https://github.com/NotoriousPOG/camera-weapon-detect">camera-weapon-detect</a>
   ·
   <a href="https://github.com/NotoriousPOG/ai-standardization-matrix">ai-standardization-matrix</a>
@@ -88,6 +90,7 @@
 | [ai-engineer-roadmap](https://github.com/NotoriousPOG/ai-engineer-roadmap) | AI · Education · Engineering | 8-week, project-driven curriculum from Python to production AI: RAG architectures, LangGraph, agents, MCP, evals, and deployment. Runs locally without a paid API. |
 | [sentinel-agent](https://github.com/NotoriousPOG/sentinel-agent) | AI · Security · SOC | SOC investigation agent. It accepts one alert, investigates with a closed set of tools, and writes a structured report. A human must approve the conclusion; it does not execute remediation. A local Floci walkthrough stores a synthetic GuardDuty finding and records approval only. Demo mode runs without an API key. |
 | [soc-agent-skills](https://github.com/NotoriousPOG/soc-agent-skills) | AI · Security · SOC | Fail-closed agent skills: look up IOCs without detonating lures, ingest advisories only with tools that exist, RAG over an operator corpus, route alerts to Slack/webhooks |
+| [blue-team-kit](https://github.com/NotoriousPOG/blue-team-kit) | Security · DFIR · Detection | Vendor-neutral kit for "is this endpoint compromised?": read-only Windows and Linux triage scripts that flag suspicious persistence, processes and files; SigmaHQ packs converted for Splunk, Elastic, Sentinel, Defender XDR and Cortex XDR; IOC search recipes; and checksum-pinned DFIR tools (Hayabusa, Chainsaw, Zircolite, YARA-X, Loki-RS, Velociraptor, UAC). MIT. |
 | [nist-ai-rmf-skill](https://github.com/NotoriousPOG/nist-ai-rmf-skill) | AI · Security · Governance | Cursor skill for full **72/72 NIST AI RMF Playbook** assessments of product AI/LLM systems (inventory, blast radius, PATs, validators) |
 | [ai-standardization-matrix](https://github.com/NotoriousPOG/ai-standardization-matrix) | AI · Security · Evals | Maturity matrix for inspectable AI automation (schema, tools, RAG, bounds, human review). Walkthrough: [github.io](https://notoriouspog.github.io/ai-standardization-matrix/) |
 | [camera-weapon-detect](https://github.com/NotoriousPOG/camera-weapon-detect) | AI · CV · Ops | Local camera review pipeline with YOLO (optional LLM crop review) |

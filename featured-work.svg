@@ -47,6 +47,7 @@
   <path class="limb" d="M455,350 C360,370 280,355 210,348"/>
   <path class="limb" d="M645,350 C740,370 820,355 890,348"/>
   <path class="limb" d="M550,390 C550,450 550,490 550,518"/>
+  <path class="limb" d="M550,262 C541,240 559,212 550,188"/>
 
   <path class="twig" d="M268,148 C230,110 190,88 168,78"/>
   <path class="twig" d="M248,168 C190,190 140,210 116,228"/>
@@ -56,6 +57,7 @@
   <path class="twig" d="M890,328 C950,310 980,292 992,278"/>
   <path class="twig" d="M550,538 C470,575 410,592 372,598"/>
   <path class="twig" d="M550,538 C630,575 690,592 728,598"/>
+  <path class="twig" d="M550,148 C550,126 550,104 550,88"/>
 
   <a href="https://github.com/NotoriousPOG" target="_top">
     <title>GitHub profile</title>
@@ -72,6 +74,8 @@
   <text class="cat-text" x="210" y="353">Computer Vision</text>
   <rect class="cat" x="808" y="328" width="164" height="40" rx="12"/>
   <text class="cat-text" x="890" y="353">Governance</text>
+  <rect class="cat" x="468" y="148" width="164" height="40" rx="12"/>
+  <text class="cat-text" x="550" y="173">Blue Team</text>
   <rect class="cat" x="468" y="518" width="164" height="40" rx="12"/>
   <text class="cat-text" x="550" y="543">Systems</text>
 
@@ -104,6 +108,11 @@
     <title>ai-standardization-matrix — inspectable AI automation maturity</title>
     <rect class="leaf" x="872" y="258" width="210" height="36" rx="10"/>
     <text class="leaf-text-sm" x="977" y="281">standardization-matrix</text>
+  </a>
+  <a href="https://github.com/NotoriousPOG/blue-team-kit" target="_top">
+    <title>blue-team-kit — endpoint triage, Sigma hunts and pinned DFIR tools</title>
+    <rect class="leaf" x="457" y="52" width="186" height="36" rx="10"/>
+    <text class="leaf-text" x="550" y="75">blue-team-kit</text>
   </a>
   <a href="https://github.com/NotoriousPOG/player-and-base-live-data" target="_top">
     <title>player-and-base-live-data — Arma Reforger live telemetry</title>
